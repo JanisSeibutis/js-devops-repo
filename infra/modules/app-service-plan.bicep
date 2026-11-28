@@ -11,6 +11,7 @@ resource appServicePlan 'Microsoft.Web/serverfarms@2025-03-01' = {
   }
   properties: {
     reserved: true
+    asyncScalingEnabled: true
   }
 }
 
