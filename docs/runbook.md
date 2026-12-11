@@ -1,6 +1,6 @@
 # Runbook
 
-Waypoint is a link shortener that runs on Azure App Service as `app-waypoint-janis`. Based on the project's naming convention, the expected URL is `https://app-waypoint-janis.azurewebsites.net` and the expected resource group is `rg-waypoint-janis`. The configured values are in the GitHub Actions variables `AZURE_APP_URL` and `AZURE_RESOURCE_GROUP`.
+Waypoint is a link shortener deployed to Azure App Service. The pipeline targets the `JanisSeibutis` resource group, set in the GitHub Actions variable `AZURE_RESOURCE_GROUP`. The Bicep parameters use `janis` in resource names such as `app-waypoint-janis` and `log-waypoint-janis`. The `AZURE_APP_URL` variable is set to `https://app-waypoint-janis.azurewebsites.net`.
 
 ## Deploy
 
@@ -12,7 +12,7 @@ Under **Actions**, open the last successful App Service deployment before the fa
 
 ## Logs
 
-In the Azure portal, open `app-waypoint-janis` and choose **Log stream** to see live logs. To view past HTTP and console logs, open **Logs** in the `log-waypoint-janis` Log Analytics workspace.
+In the Azure portal, open the `JanisSeibutis` resource group, select `app-waypoint-janis`, and choose **Log stream** to see live logs. To view past HTTP and console logs, open **Logs** in the `log-waypoint-janis` Log Analytics workspace in the same resource group.
 
 ## Last tested
 
