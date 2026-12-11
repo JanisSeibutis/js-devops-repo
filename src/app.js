@@ -2,8 +2,8 @@ import { randomInt } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import express from 'express'
 
-// The commit this copy of the app was built from. The deploy script (module 05) puts it in
-// src/commit.txt, so the smoke test can tell the new version from the one it replaced.
+// The App Service deployment script and the Docker build write the commit SHA to
+// src/commit.txt so the smoke test can verify which version is running.
 const commitFile = new URL('./commit.txt', import.meta.url)
 const COMMIT = existsSync(commitFile) ? readFileSync(commitFile, 'utf8').trim() : null
 
