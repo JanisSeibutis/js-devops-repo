@@ -16,7 +16,7 @@ In the Azure portal, open the `JanisSeibutis` resource group, select `app-waypoi
 
 ## Last tested
 
-On 2026-11-10, a push to `main` triggered the last successful App Service deployment, which passed the `/health` check. The later App Service runs on 28 November failed. [Successful deployment](https://github.com/JanisSeibutis/js-devops-repo/actions/runs/42883976836) · [Latest run](https://github.com/JanisSeibutis/js-devops-repo/actions/runs/46170375148)
+On 2026-12-11, pushing commit `b860694` to `main` automatically triggered a successful App Service deployment. After deployment, `/health` returned HTTP 200, status `healthy`, version `1.1.0`, and the matching commit SHA. [Successful deployment](https://github.com/JanisSeibutis/js-devops-repo/actions/runs/48774304297)
 
 ## Evidence
 
